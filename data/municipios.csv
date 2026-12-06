@@ -1,0 +1,679 @@
+municipio,departamento,periodo,accesos_fijos,accesos_fibra,pct_fibra,proveedores,velocidad_bajada_mbps,accesos_satelitales,accesos_anio_anterior,sitios_5g,estudio_url
+Ábrego,Norte de Santander,2026 T2,3297,2820,85.53,14,46,143,2660,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-abrego-colombia
+Acacías,Meta,2026 T2,27147,12545,46.21,21,413,1372,24815,8,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-acacias-colombia
+Acandí,Chocó,2026 T2,1440,727,50.49,14,35,387,2615,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-acandi-colombia
+Acevedo,Huila,2026 T2,2582,1245,48.22,9,21,105,3259,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-acevedo-colombia
+Agua de Dios,Cundinamarca,2026 T2,2065,652,31.57,13,55,53,1930,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-agua-de-dios-colombia
+Aguachica,Cesar,2026 T2,13272,12867,96.95,27,469,283,11938,6,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-aguachica-colombia
+Aguadas,Caldas,2026 T2,2595,1745,67.24,13,26,106,2562,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-aguadas-colombia
+Aguazul,Casanare,2026 T2,6440,5668,88.01,16,340,190,5176,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-aguazul-colombia
+Agustín Codazzi,Cesar,2026 T2,4213,3785,89.84,15,268,325,3026,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-agustin-codazzi-colombia
+Aipe,Huila,2026 T2,1040,956,91.92,10,74,80,670,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-aipe-colombia
+Albán,Cundinamarca,2026 T2,2813,2488,88.45,9,62,42,567,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-alban-colombia
+Albán,Nariño,2026 T2,1152,1147,99.57,8,31,5,320,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-alban-narino-colombia
+Albania,La Guajira,2026 T2,2699,2397,88.81,12,51,271,2254,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-albania-colombia
+Alcalá,Valle del Cauca,2026 T2,1951,1611,82.57,11,89,203,1831,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-alcala-colombia
+Algarrobo,Magdalena,2026 T2,1299,1268,97.61,10,42,31,950,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-algarrobo-colombia
+Algeciras,Huila,2026 T2,2704,2302,85.13,9,90,37,1984,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-algeciras-colombia
+Altamira,Huila,2026 T2,768,638,83.07,11,48,11,694,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-altamira-colombia
+Alvarado,Tolima,2026 T2,789,427,54.12,11,43,73,676,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-alvarado-colombia
+Amagá,Antioquia,2026 T2,6216,5310,85.42,19,95,123,6099,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-amaga-colombia
+Amalfi,Antioquia,2026 T2,2980,1858,62.35,10,48,851,2935,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-amalfi-colombia
+Ambalema,Tolima,2026 T2,545,14,2.57,8,26,24,723,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ambalema-colombia
+Anapoima,Cundinamarca,2026 T2,3339,1960,58.7,15,204,300,2647,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-anapoima-colombia
+Ancuya,Nariño,2026 T2,546,542,99.27,5,22,3,481,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ancuya-colombia
+Andalucía,Valle del Cauca,2026 T2,2937,2775,94.48,15,230,27,2673,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-andalucia-colombia
+Andes,Antioquia,2026 T2,3947,3338,84.57,13,108,83,4838,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-andes-colombia
+Angelópolis,Antioquia,2026 T2,865,748,86.47,5,51,11,760,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-angelopolis-colombia
+Anolaima,Cundinamarca,2026 T2,2535,1489,58.74,16,265,112,1231,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-anolaima-colombia
+Anorí,Antioquia,2026 T2,2978,1917,64.37,10,65,904,2451,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-anori-colombia
+Anserma,Caldas,2026 T2,5268,5114,97.08,24,267,90,4802,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-anserma-colombia
+Ansermanuevo,Valle del Cauca,2026 T2,2363,2183,92.38,8,78,52,1952,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ansermanuevo-colombia
+Apartadó,Antioquia,2026 T2,34355,26236,76.37,20,587,542,29779,11,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-apartado-colombia
+Apía,Risaralda,2026 T2,926,798,86.18,13,45,40,1004,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-apia-colombia
+Apulo,Cundinamarca,2026 T2,1536,1293,84.18,12,114,93,1187,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-apulo-colombia
+Aquitania,Boyacá,2026 T2,1199,1066,88.91,8,98,31,901,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-aquitania-colombia
+Aracataca,Magdalena,2026 T2,1707,1540,90.22,13,54,145,1398,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-aracataca-colombia
+Aranzazu,Caldas,2026 T2,916,751,81.99,9,27,28,1590,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-aranzazu-colombia
+Arauca,Arauca,2026 T2,17557,5587,31.82,22,129,1805,12744,13,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-arauca-colombia
+Arauquita,Arauca,2026 T2,4475,2190,48.94,18,152,727,4022,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-arauquita-colombia
+Arboleda,Nariño,2026 T2,618,565,91.42,5,34,2,75,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-arboleda-colombia
+Arboletes,Antioquia,2026 T2,1352,1103,81.58,14,42,180,801,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-arboletes-colombia
+Arcabuco,Boyacá,2026 T2,509,320,62.87,8,90,36,545,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-arcabuco-colombia
+Argelia,Cauca,2026 T2,574,291,50.7,6,33,45,424,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-argelia-colombia
+Ariguaní,Magdalena,2026 T2,1054,576,54.65,11,35,95,1351,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ariguani-colombia
+Arjona,Bolívar,2026 T2,10315,9784,94.85,15,34,171,9380,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-arjona-colombia
+Armenia,Antioquia,2026 T2,567,84,14.81,11,32,22,507,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-armenia-antioquia-colombia
+Armenia,Quindío,2026 T2,101835,42667,41.9,29,560,549,97421,52,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-armenia-colombia
+Armero,Tolima,2026 T2,1791,1674,93.47,8,114,67,1627,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-armero-colombia
+Ataco,Tolima,2026 T2,691,335,48.48,11,70,352,602,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ataco-colombia
+Ayapel,Córdoba,2026 T2,3951,3507,88.76,12,35,438,1442,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ayapel-colombia
+Bahía Solano,Chocó,2026 T2,1180,300,25.42,9,67,766,1159,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bahia-solano-colombia
+Baranoa,Atlántico,2026 T2,4053,3816,94.15,18,53,124,3917,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-baranoa-colombia
+Barbacoas,Nariño,2026 T2,1446,941,65.08,7,45,505,926,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-barbacoas-colombia
+Barbosa,Antioquia,2026 T2,11736,6357,54.17,17,446,270,11442,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-barbosa-colombia
+Barbosa,Santander,2026 T2,4827,4289,88.85,16,130,54,4760,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-barbosa-santander-colombia
+Barichara,Santander,2026 T2,2031,1012,49.83,10,83,126,2243,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-barichara-colombia
+Barranca de Upía,Meta,2026 T2,852,786,92.25,10,94,62,505,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-barranca-de-upia-colombia
+Barrancabermeja,Santander,2026 T2,52100,19231,36.91,26,501,534,48254,25,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-barrancabermeja-colombia
+Barrancas,La Guajira,2026 T2,3822,3704,96.91,14,28,112,3465,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-barrancas-colombia
+Barranquilla,Atlántico,2026 T2,313471,215209,68.65,49,666,1786,293184,222,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-barranquilla-colombia
+Becerril,Cesar,2026 T2,1035,230,22.22,9,68,67,744,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-becerril-colombia
+Belalcázar,Caldas,2026 T2,1259,1084,86.1,15,89,46,1122,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-belalcazar-colombia
+Belén,Boyacá,2026 T2,691,567,82.05,7,137,9,536,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-belen-colombia
+Belén de Umbría,Risaralda,2026 T2,4185,3942,94.19,12,222,91,3988,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-belen-de-umbria-colombia
+Bello,Antioquia,2026 T2,188413,71655,38.03,30,551,438,172190,49,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bello-colombia
+Belmira,Antioquia,2026 T2,1547,562,36.33,5,13,34,839,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-belmira-colombia
+Betania,Antioquia,2026 T2,2033,744,36.6,7,92,44,856,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-betania-colombia
+Betulia,Antioquia,2026 T2,1163,661,56.84,6,38,98,1309,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-betulia-colombia
+Bochalema,Norte de Santander,2026 T2,569,516,90.69,8,52,48,540,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bochalema-colombia
+Bogotá,Bogotá D.C.,2026 T2,2604868,1740122,66.8,122,605,13108,2415744,1461,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bogota-colombia
+Bojacá,Cundinamarca,2026 T2,1473,1315,89.27,12,445,65,449,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bojaca-colombia
+Bolívar,Cauca,2026 T2,1047,1006,96.08,10,62,18,506,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bolivar-colombia
+Bolívar,Valle del Cauca,2026 T2,800,696,87.0,12,205,65,701,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bolivar-valle-del-cauca-colombia
+Bosconia,Cesar,2026 T2,1896,1819,95.94,13,126,73,3038,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bosconia-colombia
+Briceño,Antioquia,2026 T2,525,12,2.29,6,20,36,616,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-briceno-colombia
+Bucaramanga,Santander,2026 T2,172915,110838,64.1,48,677,1188,166720,138,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bucaramanga-colombia
+Buenaventura,Valle del Cauca,2026 T2,32805,16797,51.2,36,95,1174,28472,16,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-buenaventura-colombia
+Buenavista,Córdoba,2026 T2,1316,437,33.21,11,22,96,1155,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-buenavista-colombia
+Buenavista,Sucre,2026 T2,828,18,2.17,6,32,10,512,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-buenavista-sucre-colombia
+Buenos Aires,Cauca,2026 T2,942,121,12.85,12,23,51,171,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-buenos-aires-colombia
+Buesaco,Nariño,2026 T2,2231,2199,98.57,8,40,24,1547,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-buesaco-colombia
+Bugalagrande,Valle del Cauca,2026 T2,3867,3494,90.35,20,291,349,3098,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-bugalagrande-colombia
+Buriticá,Antioquia,2026 T2,1061,514,48.44,8,30,57,1105,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-buritica-colombia
+Cabuyaro,Meta,2026 T2,675,461,68.3,10,95,176,582,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cabuyaro-colombia
+Cáceres,Antioquia,2026 T2,1599,1005,62.85,9,75,543,566,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caceres-colombia
+Cachipay,Cundinamarca,2026 T2,1526,1383,90.63,15,385,81,376,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cachipay-colombia
+Cáchira,Norte de Santander,2026 T2,509,46,9.04,5,37,48,407,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cachira-colombia
+Caicedo,Antioquia,2026 T2,603,0,0.0,3,19,20,738,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caicedo-colombia
+Caicedonia,Valle del Cauca,2026 T2,5360,5229,97.56,15,185,87,5198,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caicedonia-colombia
+Cajamarca,Tolima,2026 T2,850,804,94.59,12,256,45,2171,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cajamarca-colombia
+Cajibío,Cauca,2026 T2,509,295,57.96,14,73,87,196,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cajibio-colombia
+Cajicá,Cundinamarca,2026 T2,37901,26358,69.54,29,632,392,35645,9,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cajica-colombia
+Calamar,Guaviare,2026 T2,896,524,58.48,7,107,335,552,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-calamar-colombia
+Calarcá,Quindío,2026 T2,13339,6344,47.56,25,454,236,12625,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-calarca-colombia
+Caldas,Antioquia,2026 T2,26876,6411,23.85,20,492,171,25302,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caldas-colombia
+Caldono,Cauca,2026 T2,831,417,50.18,13,24,45,597,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caldono-colombia
+Cali,Valle del Cauca,2026 T2,754702,547957,72.61,97,495,2953,558962,363,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cali-colombia
+Calima,Valle del Cauca,2026 T2,3031,2795,92.21,14,408,155,2587,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-calima-colombia
+Caloto,Cauca,2026 T2,1488,798,53.63,15,42,37,1342,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caloto-colombia
+Campamento,Antioquia,2026 T2,678,487,71.83,9,113,62,495,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-campamento-colombia
+Campo de la Cruz,Atlántico,2026 T2,875,843,96.34,12,41,29,825,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-campo-de-la-cruz-colombia
+Campoalegre,Huila,2026 T2,2954,2747,92.99,16,70,69,1950,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-campoalegre-colombia
+Cañasgordas,Antioquia,2026 T2,1026,573,55.85,7,44,59,1088,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-canasgordas-colombia
+Candelaria,Valle del Cauca,2026 T2,23430,19163,81.79,36,383,108,19473,5,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-candelaria-colombia
+Caparrapí,Cundinamarca,2026 T2,752,429,57.05,10,53,26,760,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caparrapi-colombia
+Cáqueza,Cundinamarca,2026 T2,2227,1438,64.57,13,170,47,2721,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caqueza-colombia
+Caramanta,Antioquia,2026 T2,612,540,88.24,7,68,30,384,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caramanta-colombia
+Carepa,Antioquia,2026 T2,8413,3834,45.57,18,473,232,7237,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-carepa-colombia
+Carmen de Apicalá,Tolima,2026 T2,3714,3264,87.88,15,124,219,2209,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-carmen-de-apicala-colombia
+Carmen de Carupa,Cundinamarca,2026 T2,704,312,44.32,9,42,35,589,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-carmen-de-carupa-colombia
+Carolina,Antioquia,2026 T2,631,545,86.37,5,196,34,720,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-carolina-colombia
+Cartagena,Bolívar,2026 T2,264054,157531,59.66,51,555,2676,248926,133,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cartagena-colombia
+Cartagena del Chairá,Caquetá,2026 T2,629,75,11.92,6,94,550,190,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cartagena-del-chaira-colombia
+Cartago,Valle del Cauca,2026 T2,32575,19264,59.14,23,488,212,31525,10,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cartago-colombia
+Castilla la Nueva,Meta,2026 T2,2240,1992,88.93,14,177,212,1735,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-castilla-la-nueva-colombia
+Caucasia,Antioquia,2026 T2,19489,9519,48.84,20,293,676,15484,5,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-caucasia-colombia
+Cereté,Córdoba,2026 T2,10676,1719,16.1,20,282,184,9306,4,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cerete-colombia
+Cerinza,Boyacá,2026 T2,536,504,94.03,7,166,1,468,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cerinza-colombia
+Cértegui,Chocó,2026 T2,511,475,92.95,5,47,36,235,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-certegui-colombia
+Chachagüí,Nariño,2026 T2,1818,1345,73.98,10,69,43,1315,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chachagui-colombia
+Chaparral,Tolima,2026 T2,5516,5166,93.65,16,138,347,4840,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chaparral-colombia
+Charalá,Santander,2026 T2,1253,908,72.47,11,41,25,1231,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-charala-colombia
+Chía,Cundinamarca,2026 T2,55676,36914,66.3,33,664,1390,52299,23,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chia-colombia
+Chigorodó,Antioquia,2026 T2,12642,9669,76.48,18,474,228,10031,5,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chigorodo-colombia
+Chimichagua,Cesar,2026 T2,595,493,82.86,12,95,99,554,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chimichagua-colombia
+Chinácota,Norte de Santander,2026 T2,1838,1624,88.36,10,109,148,1480,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chinacota-colombia
+Chinchiná,Caldas,2026 T2,9449,2969,31.42,21,360,104,8649,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chinchina-colombia
+Chinú,Córdoba,2026 T2,2892,2456,84.92,15,87,254,2262,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chinu-colombia
+Chipaque,Cundinamarca,2026 T2,1770,1303,73.62,13,59,24,415,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chipaque-colombia
+Chiquinquirá,Boyacá,2026 T2,7591,7279,95.89,18,424,120,7525,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chiquinquira-colombia
+Chiriguaná,Cesar,2026 T2,775,708,91.35,11,145,64,1225,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-chiriguana-colombia
+Choachí,Cundinamarca,2026 T2,1745,1572,90.09,15,65,73,1121,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-choachi-colombia
+Chocontá,Cundinamarca,2026 T2,3035,2342,77.17,15,89,116,3158,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-choconta-colombia
+Cicuco,Bolívar,2026 T2,512,511,99.8,6,30,1,438,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cicuco-colombia
+Ciénaga,Magdalena,2026 T2,14171,13758,97.09,19,372,346,13854,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cienaga-colombia
+Ciénaga de Oro,Córdoba,2026 T2,1792,1455,81.19,16,46,169,992,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cienaga-de-oro-colombia
+Cimitarra,Santander,2026 T2,2304,1562,67.8,15,54,547,2046,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cimitarra-colombia
+Circasia,Quindío,2026 T2,6019,3009,49.99,15,449,263,5684,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-circasia-colombia
+Cisneros,Antioquia,2026 T2,1356,1068,78.76,9,105,67,1507,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cisneros-colombia
+Ciudad Bolívar,Antioquia,2026 T2,2108,1085,51.47,11,34,140,1898,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ciudad-bolivar-colombia
+Clemencia,Bolívar,2026 T2,601,583,97.0,8,24,18,193,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-clemencia-colombia
+Cocorná,Antioquia,2026 T2,3766,2123,56.37,11,200,109,3062,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cocorna-colombia
+Coello,Tolima,2026 T2,824,767,93.08,9,29,52,464,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-coello-colombia
+Cogua,Cundinamarca,2026 T2,3690,1719,46.59,17,188,124,2893,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cogua-colombia
+Colombia,Huila,2026 T2,584,185,31.68,6,27,54,488,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-colombia-colombia
+Cómbita,Boyacá,2026 T2,1034,502,48.55,15,102,94,1042,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-combita-colombia
+Concepción,Santander,2026 T2,505,155,30.69,8,33,17,504,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-concepcion-colombia
+Concordia,Antioquia,2026 T2,1064,595,55.92,10,55,147,1012,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-concordia-colombia
+Condoto,Chocó,2026 T2,1539,1396,90.71,6,46,143,842,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-condoto-colombia
+Confines,Santander,2026 T2,738,148,20.05,7,35,7,601,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-confines-colombia
+Consacá,Nariño,2026 T2,655,618,94.35,6,122,11,905,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-consaca-colombia
+Copacabana,Antioquia,2026 T2,27104,8491,31.33,14,487,285,25542,7,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-copacabana-colombia
+Córdoba,Quindío,2026 T2,959,743,77.48,7,113,20,176,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cordoba-colombia
+Corinto,Cauca,2026 T2,3661,3242,88.56,9,65,32,2535,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-corinto-colombia
+Corozal,Sucre,2026 T2,7547,1604,21.25,12,338,60,6711,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-corozal-colombia
+Cota,Cundinamarca,2026 T2,12054,7533,62.49,31,562,451,11150,6,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cota-colombia
+Coveñas,Sucre,2026 T2,3679,3403,92.5,14,106,272,3008,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-covenas-colombia
+Coyaima,Tolima,2026 T2,797,614,77.04,8,95,98,591,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-coyaima-colombia
+Cubarral,Meta,2026 T2,1177,1108,94.14,10,94,69,951,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cubarral-colombia
+Cucunubá,Cundinamarca,2026 T2,918,529,57.63,12,97,25,899,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cucunuba-colombia
+Cumaral,Meta,2026 T2,4553,4287,94.16,18,323,230,4059,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cumaral-colombia
+Cumaribo,Vichada,2026 T2,1627,179,11.0,11,91,1428,1221,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-cumaribo-colombia
+Curití,Santander,2026 T2,2113,1549,73.31,14,29,44,1967,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-curiti-colombia
+Curumaní,Cesar,2026 T2,1765,1450,82.15,17,218,79,3461,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-curumani-colombia
+Dabeiba,Antioquia,2026 T2,1048,625,59.64,10,131,275,1028,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-dabeiba-colombia
+Dagua,Valle del Cauca,2026 T2,3930,1967,50.05,18,89,442,4113,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-dagua-colombia
+Dibulla,La Guajira,2026 T2,1004,654,65.14,13,50,317,649,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-dibulla-colombia
+Distracción,La Guajira,2026 T2,1076,1030,95.72,10,37,44,1280,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-distraccion-colombia
+Donmatías,Antioquia,2026 T2,4792,4308,89.9,12,283,78,4630,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-donmatias-colombia
+Dosquebradas,Risaralda,2026 T2,69972,29832,42.63,28,565,231,66198,31,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-dosquebradas-colombia
+Duitama,Boyacá,2026 T2,33838,22095,65.3,26,378,78,31614,18,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-duitama-colombia
+Ebéjico,Antioquia,2026 T2,1497,7,0.47,7,21,74,1461,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ebejico-colombia
+El Bagre,Antioquia,2026 T2,7093,6008,84.7,11,79,944,6407,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-bagre-colombia
+El Banco,Magdalena,2026 T2,3255,3093,95.02,13,36,151,3573,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-banco-colombia
+El Cantón del San Pablo,Chocó,2026 T2,868,785,90.44,6,34,83,245,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-canton-del-san-pablo-colombia
+El Carmen,Norte de Santander,2026 T2,833,597,71.67,11,51,233,569,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-carmen-colombia
+El Carmen de Bolívar,Bolívar,2026 T2,3810,3744,98.27,12,182,64,2782,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-carmen-de-bolivar-colombia
+El Carmen de Chucuri,Santander,2026 T2,633,372,58.77,6,36,112,453,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-carmen-de-chucuri-colombia
+El Carmen de Viboral,Antioquia,2026 T2,15426,11403,73.92,14,404,281,12918,4,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-carmen-de-viboral-colombia
+El Cerrito,Valle del Cauca,2026 T2,10625,6022,56.68,22,262,151,9534,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-cerrito-colombia
+El Charco,Nariño,2026 T2,786,323,41.09,7,101,462,916,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-charco-colombia
+El Colegio,Cundinamarca,2026 T2,5411,4748,87.75,14,396,84,1990,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-colegio-colombia
+El Copey,Cesar,2026 T2,2758,2603,94.38,13,147,153,1715,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-copey-colombia
+El Molino,La Guajira,2026 T2,1496,1486,99.33,6,32,10,1083,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-molino-colombia
+El Paso,Cesar,2026 T2,958,860,89.77,13,83,89,1533,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-paso-colombia
+El Peñol,Nariño,2026 T2,614,610,99.35,3,11,4,546,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-penol-colombia
+El Playón,Santander,2026 T2,825,564,68.36,11,45,79,1238,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-playon-colombia
+El Retén,Magdalena,2026 T2,1055,1023,96.97,8,45,32,1307,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-reten-colombia
+El Retorno,Guaviare,2026 T2,1135,359,31.63,9,84,606,619,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-retorno-colombia
+El Rosal,Cundinamarca,2026 T2,6735,6203,92.1,19,511,111,3069,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-rosal-colombia
+El Rosario,Nariño,2026 T2,672,463,68.9,6,17,42,543,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-rosario-colombia
+El Santuario,Antioquia,2026 T2,7632,6467,84.74,9,439,92,6696,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-santuario-colombia
+El Tablón de Gómez,Nariño,2026 T2,1532,1516,98.96,7,30,4,351,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-tablon-de-gomez-colombia
+El Tambo,Cauca,2026 T2,1558,970,62.26,13,44,232,1313,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-tambo-colombia
+El Tambo,Nariño,2026 T2,1261,1248,98.97,7,12,13,1243,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-tambo-narino-colombia
+El Tarra,Norte de Santander,2026 T2,1078,696,64.56,10,44,211,827,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-tarra-colombia
+El Zulia,Norte de Santander,2026 T2,3466,3115,89.87,17,70,116,2090,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-el-zulia-colombia
+Entrerríos,Antioquia,2026 T2,2485,1707,68.69,8,165,89,3295,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-entrerrios-colombia
+Envigado,Antioquia,2026 T2,96213,40340,41.93,18,590,912,94514,57,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-envigado-colombia
+Espinal,Tolima,2026 T2,20075,11832,58.94,23,274,134,16738,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-espinal-colombia
+Facatativá,Cundinamarca,2026 T2,33606,25382,75.53,28,677,209,24667,15,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-facatativa-colombia
+Filadelfia,Caldas,2026 T2,1028,918,89.3,11,38,20,964,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-filadelfia-colombia
+Filandia,Quindío,2026 T2,2092,1784,85.28,13,137,216,2115,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-filandia-colombia
+Firavitoba,Boyacá,2026 T2,896,606,67.63,6,79,20,549,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-firavitoba-colombia
+Flandes,Tolima,2026 T2,8540,2504,29.32,16,375,174,7014,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-flandes-colombia
+Florencia,Cauca,2026 T2,889,609,68.5,5,49,4,2531,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-florencia-cauca-colombia
+Florencia,Caquetá,2026 T2,31685,23425,73.93,30,437,619,27068,32,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-florencia-colombia
+Florida,Valle del Cauca,2026 T2,5045,2376,47.1,21,286,29,4375,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-florida-colombia
+Floridablanca,Santander,2026 T2,81615,47912,58.7,32,655,306,78654,50,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-floridablanca-colombia
+Fómeque,Cundinamarca,2026 T2,1319,1140,86.43,11,78,38,211,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-fomeque-colombia
+Fonseca,La Guajira,2026 T2,6070,5898,97.17,17,54,119,3254,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-fonseca-colombia
+Fortul,Arauca,2026 T2,2737,2612,95.43,9,448,46,2138,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-fortul-colombia
+Fredonia,Antioquia,2026 T2,3473,2131,61.36,13,101,169,4499,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-fredonia-colombia
+Fresno,Tolima,2026 T2,3093,2489,80.47,13,69,123,2595,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-fresno-colombia
+Frontino,Antioquia,2026 T2,2330,1714,73.56,10,144,260,4874,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-frontino-colombia
+Fuente de Oro,Meta,2026 T2,1158,942,81.35,7,95,87,732,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-fuente-de-oro-colombia
+Fundación,Magdalena,2026 T2,6595,6346,96.22,14,49,182,7512,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-fundacion-colombia
+Funza,Cundinamarca,2026 T2,30038,16369,54.49,32,584,262,31969,13,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-funza-colombia
+Fúquene,Cundinamarca,2026 T2,573,83,14.49,11,45,31,488,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-fuquene-colombia
+Fusagasugá,Cundinamarca,2026 T2,44105,31936,72.41,26,521,362,40329,13,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-fusagasuga-colombia
+Gachancipá,Cundinamarca,2026 T2,4406,4301,97.62,18,448,50,4713,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-gachancipa-colombia
+Gachetá,Cundinamarca,2026 T2,515,205,39.81,12,35,21,564,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-gacheta-colombia
+Galapa,Atlántico,2026 T2,7450,2349,31.53,22,257,137,6692,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-galapa-colombia
+Gamarra,Cesar,2026 T2,728,685,94.09,9,44,40,776,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-gamarra-colombia
+Garagoa,Boyacá,2026 T2,2661,2531,95.11,10,60,35,2036,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-garagoa-colombia
+Garzón,Huila,2026 T2,10350,8336,80.54,23,236,122,9429,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-garzon-colombia
+Gigante,Huila,2026 T2,2657,1738,65.41,13,82,58,1274,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-gigante-colombia
+Ginebra,Valle del Cauca,2026 T2,2059,1597,77.56,15,152,74,1595,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ginebra-colombia
+Girardot,Cundinamarca,2026 T2,30113,13746,45.65,32,419,194,26723,6,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-girardot-colombia
+Girardota,Antioquia,2026 T2,15521,8356,53.84,18,468,178,14824,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-girardota-colombia
+Girón,Santander,2026 T2,46053,24750,53.74,27,593,234,44315,22,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-giron-colombia
+Gómez Plata,Antioquia,2026 T2,1252,1057,84.42,11,151,140,1398,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-gomez-plata-colombia
+Granada,Antioquia,2026 T2,1907,8,0.42,10,31,52,1781,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-granada-antioquia-colombia
+Granada,Meta,2026 T2,5591,5209,93.17,19,61,304,4390,7,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-granada-colombia
+Granada,Cundinamarca,2026 T2,746,303,40.62,9,28,28,691,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-granada-cundinamarca-colombia
+Guacarí,Valle del Cauca,2026 T2,1543,1433,92.87,18,160,51,3967,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guacari-colombia
+Guachené,Cauca,2026 T2,1119,1098,98.12,8,41,19,1242,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guachene-colombia
+Guachetá,Cundinamarca,2026 T2,1997,1277,63.95,14,92,51,1960,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guacheta-colombia
+Guachucal,Nariño,2026 T2,708,660,93.22,7,92,16,602,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guachucal-colombia
+Guadalajara de Buga,Valle del Cauca,2026 T2,33777,18050,53.44,29,456,206,32493,6,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guadalajara-de-buga-colombia
+Guadalupe,Antioquia,2026 T2,711,506,71.17,6,104,110,427,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guadalupe-antioquia-colombia
+Guadalupe,Huila,2026 T2,1139,1114,97.81,9,31,16,1302,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guadalupe-colombia
+Guaduas,Cundinamarca,2026 T2,7315,7060,96.51,20,331,122,5390,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guaduas-colombia
+Guamal,Meta,2026 T2,2992,2777,92.81,13,156,188,2477,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guamal-colombia
+Guamal,Magdalena,2026 T2,1217,1138,93.51,10,38,51,1270,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guamal-magdalena-colombia
+Guamo,Tolima,2026 T2,4906,4601,93.78,16,389,177,4205,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guamo-colombia
+Guapi,Cauca,2026 T2,507,227,44.77,7,74,279,337,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guapi-colombia
+Guarne,Antioquia,2026 T2,20224,13036,64.46,20,341,436,17746,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guarne-colombia
+Guasca,Cundinamarca,2026 T2,3085,2051,66.48,20,300,230,2138,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guasca-colombia
+Guatapé,Antioquia,2026 T2,2431,2052,84.41,13,275,170,2262,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guatape-colombia
+Guatavita,Cundinamarca,2026 T2,650,169,26.0,19,47,69,576,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guatavita-colombia
+Guateque,Boyacá,2026 T2,3048,2864,93.96,7,86,11,1553,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guateque-colombia
+Guática,Risaralda,2026 T2,682,642,94.13,8,55,34,654,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-guatica-colombia
+Hato Corozal,Casanare,2026 T2,984,793,80.59,7,47,163,1122,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-hato-corozal-colombia
+Hatonuevo,La Guajira,2026 T2,2650,2600,98.11,11,33,28,2210,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-hatonuevo-colombia
+Heliconia,Antioquia,2026 T2,604,1,0.17,5,12,27,596,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-heliconia-colombia
+Hispania,Antioquia,2026 T2,586,464,79.18,10,78,18,859,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-hispania-colombia
+Hobo,Huila,2026 T2,694,630,90.78,11,98,30,667,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-hobo-colombia
+Honda,Tolima,2026 T2,9041,8947,98.96,17,334,91,6854,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-honda-colombia
+Ibagué,Tolima,2026 T2,196992,141591,71.88,47,491,789,178085,88,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ibague-colombia
+Icononzo,Tolima,2026 T2,1450,1157,79.79,13,44,58,782,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-icononzo-colombia
+Imués,Nariño,2026 T2,773,759,98.19,7,109,13,649,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-imues-colombia
+Inírida,Guainía,2026 T2,2529,144,5.69,11,95,2385,2129,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-inirida-colombia
+Inzá,Cauca,2026 T2,1037,511,49.28,12,24,57,73,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-inza-colombia
+Ipiales,Nariño,2026 T2,10137,9914,97.8,21,474,120,9115,12,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ipiales-colombia
+Íquira,Huila,2026 T2,957,840,87.77,6,111,21,780,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-iquira-colombia
+Isnos,Huila,2026 T2,3731,2798,74.99,9,29,20,3387,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-isnos-colombia
+Istmina,Chocó,2026 T2,8781,7995,91.05,11,111,780,2186,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-istmina-colombia
+Itagüí,Antioquia,2026 T2,103455,42801,41.37,25,596,311,96998,33,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-itagui-colombia
+Jambaló,Cauca,2026 T2,1032,22,2.13,4,15,38,254,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-jambalo-colombia
+Jamundí,Valle del Cauca,2026 T2,61447,41783,68.0,30,510,466,52001,17,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-jamundi-colombia
+Jardín,Antioquia,2026 T2,1576,1232,78.17,10,178,148,3498,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-jardin-colombia
+Jenesano,Boyacá,2026 T2,1167,842,72.15,9,104,19,932,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-jenesano-colombia
+Jericó,Antioquia,2026 T2,2487,1599,64.29,11,149,187,1449,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-jerico-colombia
+Juan de Acosta,Atlántico,2026 T2,585,369,63.08,13,41,163,654,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-juan-de-acosta-colombia
+La Apartada,Córdoba,2026 T2,505,392,77.62,7,55,110,161,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-apartada-colombia
+La Argentina,Huila,2026 T2,936,592,63.25,6,47,22,874,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-argentina-colombia
+La Calera,Cundinamarca,2026 T2,10449,4135,39.57,23,399,380,9607,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-calera-colombia
+La Ceja,Antioquia,2026 T2,21681,12089,55.76,17,515,216,24508,6,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-ceja-colombia
+La Cruz,Nariño,2026 T2,1502,1487,99.0,7,77,13,1279,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-cruz-colombia
+La Cumbre,Valle del Cauca,2026 T2,4780,4114,86.07,11,116,67,2952,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-cumbre-colombia
+La Dorada,Caldas,2026 T2,21594,12896,59.72,20,330,140,20525,7,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-dorada-colombia
+La Esperanza,Norte de Santander,2026 T2,511,331,64.77,11,37,42,606,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-esperanza-colombia
+La Estrella,Antioquia,2026 T2,29664,11846,39.93,18,575,180,29037,9,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-estrella-colombia
+La Florida,Nariño,2026 T2,502,488,97.21,8,18,12,384,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-florida-colombia
+La Gloria,Cesar,2026 T2,990,789,79.7,10,53,130,1152,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-gloria-colombia
+La Jagua de Ibirico,Cesar,2026 T2,2499,2440,97.64,15,55,54,3203,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-jagua-de-ibirico-colombia
+La Llanada,Nariño,2026 T2,723,702,97.1,5,13,21,665,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-llanada-colombia
+La Macarena,Meta,2026 T2,1317,176,13.36,8,80,1039,772,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-macarena-colombia
+La Mesa,Cundinamarca,2026 T2,7096,6380,89.91,25,449,227,3590,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-mesa-colombia
+La Palma,Cundinamarca,2026 T2,738,172,23.31,7,85,37,524,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-palma-colombia
+La Paz,Cesar,2026 T2,4440,4276,96.31,10,453,164,1558,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-paz-colombia
+La Plata,Huila,2026 T2,4346,3270,75.24,21,46,63,3597,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-plata-colombia
+La Primavera,Vichada,2026 T2,511,6,1.17,6,101,504,363,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-primavera-colombia
+La Sierra,Cauca,2026 T2,1036,660,63.71,6,13,8,304,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-sierra-colombia
+La Tebaida,Quindío,2026 T2,7563,5231,69.17,15,453,163,6810,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-tebaida-colombia
+La Unión,Antioquia,2026 T2,6900,6687,96.91,12,306,75,5388,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-union-antioquia-colombia
+La Unión,Valle del Cauca,2026 T2,7018,6821,97.19,17,209,41,6593,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-union-colombia
+La Unión,Nariño,2026 T2,3835,3730,97.26,17,40,29,2149,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-union-narino-colombia
+La Vega,Cauca,2026 T2,749,739,98.66,7,227,8,111,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-vega-cauca-colombia
+La Vega,Cundinamarca,2026 T2,3170,1295,40.85,13,81,281,2472,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-vega-colombia
+La Victoria,Valle del Cauca,2026 T2,1709,1418,82.97,14,264,22,1649,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-victoria-colombia
+La Virginia,Risaralda,2026 T2,4278,2671,62.44,13,390,48,3808,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-la-virginia-colombia
+Lebrija,Santander,2026 T2,7043,3591,50.99,30,124,214,6855,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-lebrija-colombia
+Lejanías,Meta,2026 T2,1255,727,57.93,9,42,79,1259,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-lejanias-colombia
+Lenguazaque,Cundinamarca,2026 T2,1146,662,57.77,9,76,36,1085,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-lenguazaque-colombia
+Leticia,Amazonas,2026 T2,6431,4912,76.38,18,34,1494,4967,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-leticia-colombia
+Líbano,Tolima,2026 T2,4429,3849,86.9,13,80,125,2168,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-libano-colombia
+López de Micay,Cauca,2026 T2,632,2,0.32,4,99,630,321,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-lopez-de-micay-colombia
+Lorica,Córdoba,2026 T2,4892,2443,49.94,21,53,301,4209,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-lorica-colombia
+Los Andes,Nariño,2026 T2,698,667,95.56,7,22,31,575,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-los-andes-colombia
+Los Palmitos,Sucre,2026 T2,2022,39,1.93,7,27,11,1748,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-los-palmitos-colombia
+Los Patios,Norte de Santander,2026 T2,24017,14395,59.94,21,371,540,19950,9,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-los-patios-colombia
+Los Santos,Santander,2026 T2,635,22,3.46,11,147,190,421,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-los-santos-colombia
+Luruaco,Atlántico,2026 T2,705,649,92.06,11,38,51,685,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-luruaco-colombia
+Macanal,Boyacá,2026 T2,978,950,97.14,4,63,28,631,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-macanal-colombia
+Maceo,Antioquia,2026 T2,1421,973,68.47,7,101,274,1248,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-maceo-colombia
+Machetá,Cundinamarca,2026 T2,1291,823,63.75,10,61,28,1173,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-macheta-colombia
+Madrid,Cundinamarca,2026 T2,52930,43958,83.05,30,683,304,47950,11,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-madrid-colombia
+Magangué,Bolívar,2026 T2,8715,8447,96.92,19,291,96,8662,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-magangue-colombia
+Mahates,Bolívar,2026 T2,813,621,76.38,10,36,80,234,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mahates-colombia
+Maicao,La Guajira,2026 T2,25451,9178,36.06,22,200,2754,4048,7,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-maicao-colombia
+Majagual,Sucre,2026 T2,921,845,91.75,14,32,74,769,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-majagual-colombia
+Málaga,Santander,2026 T2,2377,2205,92.76,15,84,29,2210,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-malaga-colombia
+Malambo,Atlántico,2026 T2,12578,5084,40.42,19,285,138,11867,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-malambo-colombia
+Manatí,Atlántico,2026 T2,768,737,95.96,7,32,30,950,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-manati-colombia
+Manaure Balcón del Cesar,Cesar,2026 T2,1322,1259,95.23,7,154,63,421,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-manaure-balcon-del-cesar-colombia
+Manaure,La Guajira,2026 T2,985,639,64.87,10,58,261,968,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-manaure-colombia
+Maní,Casanare,2026 T2,1200,878,73.17,8,51,319,1103,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mani-colombia
+Manizales,Caldas,2026 T2,116338,32850,28.24,33,511,788,110470,58,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-manizales-colombia
+Manzanares,Caldas,2026 T2,2373,1968,82.93,13,51,18,1349,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-manzanares-colombia
+Mapiripán,Meta,2026 T2,723,44,6.09,7,92,609,749,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mapiripan-colombia
+Margarita,Bolívar,2026 T2,579,565,97.58,10,36,14,517,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-margarita-colombia
+María la Baja,Bolívar,2026 T2,2844,2615,91.95,14,69,33,2033,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-maria-la-baja-colombia
+Marinilla,Antioquia,2026 T2,23804,19218,80.73,15,499,129,21422,4,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-marinilla-colombia
+Marmato,Caldas,2026 T2,895,635,70.95,14,101,99,884,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-marmato-colombia
+Marquetalia,Caldas,2026 T2,1169,865,73.99,7,78,11,1050,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-marquetalia-colombia
+Marsella,Risaralda,2026 T2,1768,1680,95.02,12,44,63,1709,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-marsella-colombia
+Medellín,Antioquia,2026 T2,871619,316716,36.34,74,555,5080,818746,387,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-medellin-colombia
+Medina,Cundinamarca,2026 T2,546,426,78.02,8,81,83,462,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-medina-colombia
+Medio San Juan,Chocó,2026 T2,670,457,68.21,7,49,206,151,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-medio-san-juan-colombia
+Melgar,Tolima,2026 T2,11798,8607,72.95,25,265,273,10001,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-melgar-colombia
+Mesetas,Meta,2026 T2,1385,1096,79.13,12,50,183,1206,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mesetas-colombia
+Miraflores,Boyacá,2026 T2,957,851,88.92,7,28,35,906,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-miraflores-colombia
+Miranda,Cauca,2026 T2,2863,2638,92.14,16,95,26,2101,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-miranda-colombia
+Mistrató,Risaralda,2026 T2,726,528,72.73,9,84,169,788,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mistrato-colombia
+Mitú,Vaupés,2026 T2,1372,18,1.31,9,98,1354,966,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mitu-colombia
+Mocoa,Putumayo,2026 T2,5699,5550,97.39,20,306,138,5698,8,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mocoa-colombia
+Momil,Córdoba,2026 T2,530,489,92.26,9,67,41,376,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-momil-colombia
+Mompós,Bolívar,2026 T2,2789,2659,95.34,13,35,47,1876,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mompos-colombia
+Moniquirá,Boyacá,2026 T2,2970,2895,97.47,8,166,68,1567,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-moniquira-colombia
+Montebello,Antioquia,2026 T2,644,201,31.21,6,41,17,326,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-montebello-colombia
+Montecristo,Bolívar,2026 T2,994,464,46.68,5,68,530,516,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-montecristo-colombia
+Montelíbano,Córdoba,2026 T2,3751,3288,87.66,18,55,339,4477,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-montelibano-colombia
+Montenegro,Quindío,2026 T2,7180,5315,74.03,18,363,203,6429,4,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-montenegro-colombia
+Montería,Córdoba,2026 T2,84701,39390,46.5,35,471,1233,74187,54,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-monteria-colombia
+Monterrey,Casanare,2026 T2,1179,741,62.85,9,70,163,296,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-monterrey-colombia
+Morales,Bolívar,2026 T2,520,140,26.92,7,75,379,252,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-morales-bolivar-colombia
+Morales,Cauca,2026 T2,594,262,44.11,11,38,47,248,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-morales-colombia
+Morroa,Sucre,2026 T2,501,461,92.02,8,64,38,233,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-morroa-colombia
+Mosquera,Cundinamarca,2026 T2,50824,35296,69.45,26,646,285,46958,14,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mosquera-colombia
+Motavita,Boyacá,2026 T2,509,436,85.66,10,155,11,393,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-motavita-colombia
+Mutatá,Antioquia,2026 T2,1397,1097,78.53,12,114,172,1417,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-mutata-colombia
+Nariño,Nariño,2026 T2,679,630,92.78,5,19,49,655,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-narino-colombia
+Nechí,Antioquia,2026 T2,1918,1383,72.11,7,196,495,912,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-nechi-colombia
+Necoclí,Antioquia,2026 T2,5151,4302,83.52,18,124,614,1711,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-necocli-colombia
+Neira,Caldas,2026 T2,1574,1042,66.2,20,39,96,1511,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-neira-colombia
+Neiva,Huila,2026 T2,103245,56270,54.5,43,607,448,97344,54,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-neiva-colombia
+Nemocón,Cundinamarca,2026 T2,2520,2068,82.06,21,68,65,2232,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-nemocon-colombia
+Nilo,Cundinamarca,2026 T2,666,102,15.32,16,49,208,751,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-nilo-colombia
+Nobsa,Boyacá,2026 T2,3516,3485,99.12,7,189,17,3231,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-nobsa-colombia
+Norcasia,Caldas,2026 T2,653,571,87.44,7,117,50,706,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-norcasia-colombia
+Nóvita,Chocó,2026 T2,731,445,60.88,6,65,270,420,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-novita-colombia
+Nueva Granada,Magdalena,2026 T2,739,476,64.41,9,40,62,743,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-nueva-granada-colombia
+Obando,Valle del Cauca,2026 T2,1640,1490,90.85,13,77,28,1519,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-obando-colombia
+Ocaña,Norte de Santander,2026 T2,22502,22329,99.23,23,286,139,12042,10,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ocana-colombia
+Oiba,Santander,2026 T2,1424,1060,74.44,10,43,36,1031,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-oiba-colombia
+Oporapa,Huila,2026 T2,1353,1008,74.5,7,58,10,651,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-oporapa-colombia
+Orito,Putumayo,2026 T2,3082,2876,93.32,14,113,203,3166,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-orito-colombia
+Orocué,Casanare,2026 T2,921,522,56.68,5,53,399,826,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-orocue-colombia
+Ortega,Tolima,2026 T2,630,448,71.11,7,49,177,824,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ortega-colombia
+Ovejas,Sucre,2026 T2,869,518,59.61,10,22,43,425,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ovejas-colombia
+Pacho,Cundinamarca,2026 T2,5912,3032,51.29,17,180,106,6630,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pacho-colombia
+Pácora,Caldas,2026 T2,1398,1129,80.76,9,100,13,1110,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pacora-colombia
+Padilla,Cauca,2026 T2,747,613,82.06,4,60,11,208,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-padilla-colombia
+Paicol,Huila,2026 T2,983,590,60.02,13,37,17,811,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-paicol-colombia
+Pailitas,Cesar,2026 T2,655,492,75.11,11,196,81,910,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pailitas-colombia
+Paipa,Boyacá,2026 T2,9057,7735,85.4,18,225,113,8585,4,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-paipa-colombia
+Palermo,Huila,2026 T2,2357,1944,82.48,20,133,165,2075,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-palermo-colombia
+Palestina,Caldas,2026 T2,2676,1625,60.72,18,60,251,2259,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-palestina-colombia
+Palestina,Huila,2026 T2,502,126,25.1,8,32,25,431,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-palestina-huila-colombia
+Palmar de Varela,Atlántico,2026 T2,2545,2502,98.31,16,59,37,1990,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-palmar-de-varela-colombia
+Palmira,Valle del Cauca,2026 T2,93399,52560,56.27,38,494,614,87209,27,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-palmira-colombia
+Pamplona,Norte de Santander,2026 T2,7104,6961,97.99,16,656,117,6673,5,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pamplona-colombia
+Pandi,Cundinamarca,2026 T2,669,472,70.55,13,360,33,604,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pandi-colombia
+Paratebueno,Cundinamarca,2026 T2,560,445,79.46,11,85,89,421,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-paratebueno-colombia
+Pasca,Cundinamarca,2026 T2,647,364,56.26,8,93,20,503,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pasca-colombia
+Pasto,Nariño,2026 T2,93991,57068,60.72,33,489,285,82893,56,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pasto-colombia
+Patía,Cauca,2026 T2,1870,1700,90.91,18,75,73,1051,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-patia-colombia
+Paz de Ariporo,Casanare,2026 T2,3812,2745,72.01,11,59,436,2995,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-paz-de-ariporo-colombia
+Pelaya,Cesar,2026 T2,874,784,89.7,9,53,90,1186,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pelaya-colombia
+Peñol,Antioquia,2026 T2,6624,5109,77.13,13,86,271,7942,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-penol-colombia
+Pensilvania,Caldas,2026 T2,1902,1466,77.08,8,76,35,1607,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pensilvania-colombia
+Pereira,Risaralda,2026 T2,149662,56785,37.94,40,502,1912,143656,70,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pereira-colombia
+Piedecuesta,Santander,2026 T2,47038,27432,58.32,33,649,485,46296,13,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-piedecuesta-colombia
+Piedras,Tolima,2026 T2,596,531,89.09,9,36,63,556,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-piedras-colombia
+Piendamó - Tunía,Cauca,2026 T2,3563,2866,80.44,17,83,62,1213,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-piendamo-tunia-colombia
+Pijao,Quindío,2026 T2,740,615,83.11,6,72,55,487,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pijao-colombia
+Pijiño del Carmen,Magdalena,2026 T2,525,501,95.43,7,51,24,763,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pijino-del-carmen-colombia
+Pital,Huila,2026 T2,1788,1023,57.21,10,48,6,1296,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pital-colombia
+Pitalito,Huila,2026 T2,22776,18607,81.7,29,264,343,17698,8,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pitalito-colombia
+Pivijay,Magdalena,2026 T2,3201,3086,96.41,12,41,106,2959,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pivijay-colombia
+Planadas,Tolima,2026 T2,987,563,57.04,7,85,424,926,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-planadas-colombia
+Planeta Rica,Córdoba,2026 T2,6532,6184,94.67,16,60,215,9484,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-planeta-rica-colombia
+Plato,Magdalena,2026 T2,4307,4119,95.64,14,58,131,4313,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-plato-colombia
+Policarpa,Nariño,2026 T2,1607,1252,77.91,8,11,35,1286,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-policarpa-colombia
+Polonuevo,Atlántico,2026 T2,786,724,92.11,10,38,61,582,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-polonuevo-colombia
+Popayán,Cauca,2026 T2,86701,46870,54.06,42,428,411,74212,58,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-popayan-colombia
+Pore,Casanare,2026 T2,770,624,81.04,7,38,74,308,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pore-colombia
+Pradera,Valle del Cauca,2026 T2,7070,5360,75.81,22,227,40,6757,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pradera-colombia
+Providencia,San Andrés y Providencia,2026 T2,628,270,42.99,6,69,358,379,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-providencia-colombia
+Pueblo Bello,Cesar,2026 T2,576,332,57.64,9,87,235,824,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pueblo-bello-colombia
+Pueblo Rico,Risaralda,2026 T2,671,520,77.5,9,60,89,692,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-pueblo-rico-colombia
+Puebloviejo,Magdalena,2026 T2,627,603,96.17,6,34,24,557,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puebloviejo-colombia
+Puente Nacional,Santander,2026 T2,590,269,45.59,10,100,76,423,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puente-nacional-colombia
+Puerto Asís,Putumayo,2026 T2,11159,10594,94.94,21,98,559,7726,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-asis-colombia
+Puerto Berrío,Antioquia,2026 T2,3047,2537,83.26,18,50,296,3255,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-berrio-colombia
+Puerto Boyacá,Boyacá,2026 T2,5098,4736,92.9,18,132,345,5746,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-boyaca-colombia
+Puerto Caicedo,Putumayo,2026 T2,1291,1166,90.32,7,371,125,1297,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-caicedo-colombia
+Puerto Carreño,Vichada,2026 T2,4646,247,5.32,15,94,4302,3905,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-carreno-colombia
+Puerto Colombia,Atlántico,2026 T2,14501,9595,66.17,16,666,372,11655,18,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-colombia-colombia
+Puerto Gaitán,Meta,2026 T2,6014,2285,37.99,19,101,3000,6340,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-gaitan-colombia
+Puerto Guzmán,Putumayo,2026 T2,1329,1052,79.16,7,282,275,926,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-guzman-colombia
+Puerto Leguízamo,Putumayo,2026 T2,798,131,16.42,8,84,661,699,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-leguizamo-colombia
+Puerto Libertador,Córdoba,2026 T2,1073,837,78.01,16,54,228,591,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-libertador-colombia
+Puerto López,Meta,2026 T2,3302,2569,77.8,15,122,728,2730,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-lopez-colombia
+Puerto Nare,Antioquia,2026 T2,824,635,77.06,4,49,93,1046,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-nare-colombia
+Puerto Salgar,Cundinamarca,2026 T2,5259,5122,97.39,13,345,89,4388,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-salgar-colombia
+Puerto Santander,Norte de Santander,2026 T2,1069,991,92.7,6,55,77,933,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-santander-colombia
+Puerto Tejada,Cauca,2026 T2,5827,5118,87.83,14,344,15,7175,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-tejada-colombia
+Puerto Wilches,Santander,2026 T2,3616,1239,34.26,10,42,250,3381,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-puerto-wilches-colombia
+Purificación,Tolima,2026 T2,3046,2810,92.25,17,169,74,2719,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-purificacion-colombia
+Purísima de la Concepción,Córdoba,2026 T2,701,674,96.15,6,64,27,337,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-purisima-de-la-concepcion-colombia
+Quibdó,Chocó,2026 T2,14953,12439,83.19,28,103,1471,10036,18,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-quibdo-colombia
+Quimbaya,Quindío,2026 T2,5601,4056,72.42,17,350,229,5005,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-quimbaya-colombia
+Quinchía,Risaralda,2026 T2,1647,1399,84.94,11,52,50,1606,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-quinchia-colombia
+Ramiriquí,Boyacá,2026 T2,2700,1292,47.85,13,88,19,1679,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ramiriqui-colombia
+Ráquira,Boyacá,2026 T2,918,598,65.14,9,15,37,902,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-raquira-colombia
+Remedios,Antioquia,2026 T2,2906,1300,44.74,7,67,1176,3134,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-remedios-colombia
+Repelón,Atlántico,2026 T2,626,596,95.21,11,30,29,674,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-repelon-colombia
+Restrepo,Meta,2026 T2,5127,4723,92.12,18,362,382,4921,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-restrepo-colombia
+Restrepo,Valle del Cauca,2026 T2,3001,2721,90.67,15,217,38,2544,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-restrepo-valle-del-cauca-colombia
+Retiro,Antioquia,2026 T2,10260,8906,86.8,14,434,715,9163,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-retiro-colombia
+Ricaurte,Cundinamarca,2026 T2,6207,1605,25.86,26,373,217,4541,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ricaurte-colombia
+Río de Oro,Cesar,2026 T2,944,779,82.52,7,126,53,1542,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-rio-de-oro-colombia
+Río Quito,Chocó,2026 T2,535,405,75.7,6,47,130,1074,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-rio-quito-colombia
+Rioblanco,Tolima,2026 T2,2523,2325,92.15,5,23,198,1640,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-rioblanco-colombia
+Riofrío,Valle del Cauca,2026 T2,780,721,92.44,11,159,53,634,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-riofrio-colombia
+Riohacha,La Guajira,2026 T2,32553,15017,46.13,29,489,968,30926,12,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-riohacha-colombia
+Rionegro,Antioquia,2026 T2,62268,39651,63.68,27,553,945,56138,25,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-rionegro-colombia
+Rionegro,Santander,2026 T2,2453,557,22.71,16,24,181,3148,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-rionegro-santander-colombia
+Riosucio,Chocó,2026 T2,1304,18,1.38,9,98,1285,631,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-riosucio-choco-colombia
+Riosucio,Caldas,2026 T2,6132,5218,85.09,20,71,74,5344,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-riosucio-colombia
+Risaralda,Caldas,2026 T2,862,696,80.74,15,104,69,610,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-risaralda-colombia
+Rivera,Huila,2026 T2,3545,2636,74.36,13,159,178,2160,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-rivera-colombia
+Roldanillo,Valle del Cauca,2026 T2,8198,7988,97.44,19,208,83,7193,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-roldanillo-colombia
+Rosas,Cauca,2026 T2,1360,1109,81.54,5,44,12,369,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-rosas-colombia
+Rovira,Tolima,2026 T2,571,471,82.49,7,104,100,725,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-rovira-colombia
+Sabana de Torres,Santander,2026 T2,2769,2253,81.37,18,109,368,2529,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sabana-de-torres-colombia
+Sabanagrande,Atlántico,2026 T2,4271,4166,97.54,18,50,102,3735,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sabanagrande-colombia
+Sabanalarga,Antioquia,2026 T2,577,385,66.72,10,43,52,225,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sabanalarga-antioquia-colombia
+Sabanalarga,Atlántico,2026 T2,7274,7052,96.95,20,230,118,5371,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sabanalarga-colombia
+Sabaneta,Antioquia,2026 T2,55523,29682,53.46,17,605,376,44928,18,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sabaneta-colombia
+Sáchica,Boyacá,2026 T2,856,708,82.71,9,59,28,850,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sachica-colombia
+Sahagún,Córdoba,2026 T2,4632,3764,81.26,17,314,285,5749,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sahagun-colombia
+Saladoblanco,Huila,2026 T2,1302,881,67.67,9,43,23,1888,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-saladoblanco-colombia
+Salamina,Caldas,2026 T2,1297,1145,88.28,11,47,99,1505,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-salamina-colombia
+Salamina,Magdalena,2026 T2,616,603,97.89,6,62,12,687,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-salamina-magdalena-colombia
+Salento,Quindío,2026 T2,1250,994,79.52,13,81,135,1154,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-salento-colombia
+Salgar,Antioquia,2026 T2,2658,1631,61.36,10,32,126,2232,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-salgar-colombia
+Samacá,Boyacá,2026 T2,2110,1960,92.89,9,180,34,1152,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-samaca-colombia
+Samaná,Caldas,2026 T2,1141,747,65.47,7,96,52,1538,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-samana-colombia
+Samaniego,Nariño,2026 T2,1998,1871,93.64,11,95,97,1461,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-samaniego-colombia
+Sampués,Sucre,2026 T2,3560,1383,38.85,13,59,120,1636,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sampues-colombia
+San Agustín,Huila,2026 T2,3156,2276,72.12,13,61,46,2881,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-agustin-colombia
+San Alberto,Cesar,2026 T2,6467,6233,96.38,18,52,69,3422,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-alberto-colombia
+San Andrés,San Andrés y Providencia,2026 T2,15888,14308,90.06,12,501,163,12977,8,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-andres-colombia
+San Andrés de Sotavento,Córdoba,2026 T2,1024,990,96.68,14,22,29,1184,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-andres-de-sotavento-colombia
+San Andrés de Tumaco,Nariño,2026 T2,6226,4123,66.22,16,49,2073,6606,7,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-andres-de-tumaco-colombia
+San Andrés,Santander,2026 T2,759,708,93.28,11,242,19,652,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-andres-santander-colombia
+San Antero,Córdoba,2026 T2,2310,1577,68.27,15,60,125,1602,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-antero-colombia
+San Antonio del Tequendama,Cundinamarca,2026 T2,848,466,54.95,12,47,61,573,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-antonio-del-tequendama-colombia
+San Bernardo,Nariño,2026 T2,802,796,99.25,5,19,3,563,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-bernardo-colombia
+San Bernardo del Viento,Córdoba,2026 T2,664,9,1.36,10,35,162,555,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-bernardo-del-viento-colombia
+San Carlos,Antioquia,2026 T2,3300,2469,74.82,9,141,131,2927,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-carlos-colombia
+San Carlos,Córdoba,2026 T2,553,427,77.22,11,44,113,632,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-carlos-cordoba-colombia
+San Diego,Cesar,2026 T2,1108,1025,92.51,12,167,78,694,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-diego-colombia
+San Estanislao,Bolívar,2026 T2,652,628,96.32,9,32,22,335,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-estanislao-colombia
+San Francisco,Cundinamarca,2026 T2,2028,1669,82.3,12,169,129,772,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-francisco-colombia
+San Gil,Santander,2026 T2,12775,10404,81.44,20,423,54,15837,6,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-gil-colombia
+San Jacinto,Bolívar,2026 T2,802,759,94.64,7,70,42,258,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-jacinto-colombia
+San Jerónimo,Antioquia,2026 T2,1223,227,18.56,12,39,260,1847,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-jeronimo-colombia
+San José de Cúcuta,Norte de Santander,2026 T2,163486,88833,54.34,43,437,6718,136725,103,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-jose-de-cucuta-colombia
+San José de Toluviejo,Sucre,2026 T2,824,717,87.01,12,53,78,790,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-jose-de-toluviejo-colombia
+San José de Uré,Córdoba,2026 T2,880,782,88.86,11,32,98,311,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-jose-de-ure-colombia
+San José del Fragua,Caquetá,2026 T2,597,517,86.6,8,55,79,37,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-jose-del-fragua-colombia
+San José del Guaviare,Guaviare,2026 T2,6569,5108,77.76,18,77,1383,5240,6,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-jose-del-guaviare-colombia
+San Juan de Betulia,Sucre,2026 T2,538,514,95.54,8,34,13,668,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-juan-de-betulia-colombia
+San Juan de Urabá,Antioquia,2026 T2,965,819,84.87,13,53,98,641,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-juan-de-uraba-colombia
+San Juan del Cesar,La Guajira,2026 T2,4429,4140,93.47,16,69,118,3112,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-juan-del-cesar-colombia
+San Juan Nepomuceno,Bolívar,2026 T2,617,576,93.35,10,61,38,60,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-juan-nepomuceno-colombia
+San Lorenzo,Nariño,2026 T2,1294,1217,94.05,6,23,18,568,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-lorenzo-colombia
+San Luis,Antioquia,2026 T2,2380,602,25.29,12,99,152,1851,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-luis-colombia
+San Luis de Sincé,Sucre,2026 T2,1270,1131,89.06,10,38,15,1580,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-luis-de-since-colombia
+San Luis,Tolima,2026 T2,984,800,81.3,10,35,106,479,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-luis-tolima-colombia
+San Marcos,Sucre,2026 T2,4071,1679,41.24,14,76,94,2667,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-marcos-colombia
+San Martín,Cesar,2026 T2,2215,2090,94.36,12,51,124,2044,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-martin-cesar-colombia
+San Martín,Meta,2026 T2,2820,2325,82.45,13,257,313,2208,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-martin-colombia
+San Miguel,Putumayo,2026 T2,1482,1291,87.11,8,280,191,1193,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-miguel-colombia
+San Onofre,Sucre,2026 T2,3033,2727,89.91,10,35,238,2188,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-onofre-colombia
+San Pablo,Bolívar,2026 T2,2541,2171,85.44,8,40,254,1941,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-pablo-colombia
+San Pablo,Nariño,2026 T2,1448,1341,92.61,10,55,5,484,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-pablo-narino-colombia
+San Pedro,Sucre,2026 T2,1369,840,61.36,8,20,24,1257,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-pedro-colombia
+San Pedro de los Milagros,Antioquia,2026 T2,7859,2014,25.63,14,228,172,7036,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-pedro-de-los-milagros-colombia
+San Pedro de Urabá,Antioquia,2026 T2,1384,961,69.44,8,83,229,1276,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-pedro-de-uraba-colombia
+San Pedro,Valle del Cauca,2026 T2,1061,953,89.82,14,139,30,1008,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-pedro-valle-del-cauca-colombia
+San Rafael,Antioquia,2026 T2,1477,1190,80.57,9,88,137,3029,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-rafael-colombia
+San Roque,Antioquia,2026 T2,1926,1429,74.2,12,99,335,2135,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-roque-colombia
+San Sebastián de Buenavista,Magdalena,2026 T2,725,599,82.62,9,34,44,805,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-sebastian-de-buenavista-colombia
+San Sebastián de Mariquita,Tolima,2026 T2,8218,7353,89.47,24,145,166,6505,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-sebastian-de-mariquita-colombia
+San Vicente de Chucurí,Santander,2026 T2,3663,2442,66.67,18,38,183,3084,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-vicente-de-chucuri-colombia
+San Vicente del Caguán,Caquetá,2026 T2,3364,1965,58.41,11,91,1373,2150,3,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-vicente-del-caguan-colombia
+San Vicente Ferrer,Antioquia,2026 T2,1668,18,1.08,10,309,212,1393,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-san-vicente-ferrer-colombia
+Sandoná,Nariño,2026 T2,896,858,95.76,11,78,35,1308,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sandona-colombia
+Santa Ana,Magdalena,2026 T2,1510,1463,96.89,10,44,47,1276,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-ana-colombia
+Santa Bárbara,Antioquia,2026 T2,4720,2962,62.75,16,85,78,3184,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-barbara-colombia
+Santa Fé de Antioquia,Antioquia,2026 T2,4228,3587,84.84,18,317,386,6239,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-fe-de-antioquia-colombia
+Santa María,Huila,2026 T2,1587,299,18.84,7,23,15,855,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-maria-colombia
+Santa Marta,Magdalena,2026 T2,129890,76914,59.21,43,531,2068,120694,78,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-marta-colombia
+Santa Rosa,Bolívar,2026 T2,960,862,89.79,9,57,98,591,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-rosa-colombia
+Santa Rosa de Cabal,Risaralda,2026 T2,18912,8212,43.42,23,436,200,17944,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-rosa-de-cabal-colombia
+Santa Rosa de Osos,Antioquia,2026 T2,3884,2930,75.44,15,325,212,3304,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-rosa-de-osos-colombia
+Santa Rosa de Viterbo,Boyacá,2026 T2,1303,1138,87.34,9,228,25,464,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-rosa-de-viterbo-colombia
+Santa Rosa del Sur,Bolívar,2026 T2,2384,1377,57.76,8,54,1007,930,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santa-rosa-del-sur-colombia
+Santacruz,Nariño,2026 T2,954,605,63.42,4,39,72,947,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santacruz-colombia
+Santander de Quilichao,Cauca,2026 T2,13727,7402,53.92,35,320,191,13652,5,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santander-de-quilichao-colombia
+Santiago de Tolú,Sucre,2026 T2,2230,2084,93.45,13,83,142,1582,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santiago-de-tolu-colombia
+Santo Domingo,Antioquia,2026 T2,838,383,45.7,10,98,200,509,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santo-domingo-colombia
+Santo Tomás,Atlántico,2026 T2,2656,2496,93.98,17,81,55,2470,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santo-tomas-colombia
+Santuario,Risaralda,2026 T2,1676,1529,91.23,13,45,60,1551,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-santuario-colombia
+Sapuyes,Nariño,2026 T2,603,581,96.35,4,95,7,504,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sapuyes-colombia
+Saravena,Arauca,2026 T2,12505,12074,96.55,15,372,205,9787,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-saravena-colombia
+Sardinata,Norte de Santander,2026 T2,2190,1587,72.47,12,57,514,1334,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sardinata-colombia
+Sasaima,Cundinamarca,2026 T2,2093,1002,47.87,9,73,110,1647,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sasaima-colombia
+Segovia,Antioquia,2026 T2,5374,3839,71.44,12,50,876,4399,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-segovia-colombia
+Sesquilé,Cundinamarca,2026 T2,2963,2235,75.43,21,91,133,2373,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sesquile-colombia
+Sevilla,Valle del Cauca,2026 T2,7142,6981,97.75,16,241,107,5854,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sevilla-colombia
+Siachoque,Boyacá,2026 T2,589,346,58.74,9,92,13,362,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-siachoque-colombia
+Sibaté,Cundinamarca,2026 T2,10452,9387,89.81,20,411,52,8700,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sibate-colombia
+Sibundoy,Putumayo,2026 T2,1263,1174,92.95,8,81,12,748,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sibundoy-colombia
+Silvania,Cundinamarca,2026 T2,3364,1364,40.55,20,159,161,2299,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-silvania-colombia
+Silvia,Cauca,2026 T2,534,437,81.84,11,84,83,61,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-silvia-colombia
+Simijaca,Cundinamarca,2026 T2,3779,3244,85.84,17,62,32,2598,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-simijaca-colombia
+Simití,Bolívar,2026 T2,1076,757,70.35,7,25,130,481,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-simiti-colombia
+Sincelejo,Sucre,2026 T2,71035,27034,38.06,29,363,302,55304,31,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sincelejo-colombia
+Sitionuevo,Magdalena,2026 T2,822,775,94.28,9,43,42,1038,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sitionuevo-colombia
+Soacha,Cundinamarca,2026 T2,203974,125014,61.29,33,549,796,186908,58,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-soacha-colombia
+Soatá,Boyacá,2026 T2,573,456,79.58,9,46,16,626,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-soata-colombia
+Socha,Boyacá,2026 T2,543,496,91.34,10,39,39,442,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-socha-colombia
+Socorro,Santander,2026 T2,5528,4687,84.79,19,385,42,4538,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-socorro-colombia
+Sogamoso,Boyacá,2026 T2,37807,22039,58.29,28,370,77,34858,14,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sogamoso-colombia
+Soledad,Atlántico,2026 T2,114321,73751,64.51,24,637,183,104693,34,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-soledad-colombia
+Sonsón,Antioquia,2026 T2,5433,1573,28.95,11,60,314,4936,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sonson-colombia
+Sopetrán,Antioquia,2026 T2,1899,596,31.38,12,82,404,2130,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sopetran-colombia
+Sopó,Cundinamarca,2026 T2,5669,2802,49.43,27,435,279,5067,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sopo-colombia
+Soracá,Boyacá,2026 T2,570,399,70.0,11,119,11,400,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-soraca-colombia
+Sotaquirá,Boyacá,2026 T2,682,226,33.14,11,63,84,769,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sotaquira-colombia
+Suaita,Santander,2026 T2,517,434,83.95,9,23,38,492,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-suaita-colombia
+Suárez,Cauca,2026 T2,1467,293,19.97,11,39,183,1694,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-suarez-colombia
+Suaza,Huila,2026 T2,926,337,36.39,8,22,38,491,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-suaza-colombia
+Subachoque,Cundinamarca,2026 T2,2310,1613,69.83,17,225,263,2787,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-subachoque-colombia
+Sucre,Cauca,2026 T2,532,524,98.5,8,32,8,32,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sucre-colombia
+Suesca,Cundinamarca,2026 T2,3062,2182,71.26,19,207,103,2627,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-suesca-colombia
+Supía,Caldas,2026 T2,3344,3169,94.77,16,60,80,3051,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-supia-colombia
+Susa,Cundinamarca,2026 T2,596,402,67.45,8,77,22,533,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-susa-colombia
+Sutamarchán,Boyacá,2026 T2,880,807,91.7,7,24,23,813,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sutamarchan-colombia
+Sutatausa,Cundinamarca,2026 T2,845,404,47.81,10,95,54,752,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-sutatausa-colombia
+Tabio,Cundinamarca,2026 T2,5909,4978,84.24,19,476,192,5815,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tabio-colombia
+Tadó,Chocó,2026 T2,827,708,85.61,5,49,119,410,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tado-colombia
+Talaigua Nuevo,Bolívar,2026 T2,1740,1735,99.71,6,41,5,478,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-talaigua-nuevo-colombia
+Tame,Arauca,2026 T2,7615,6709,88.1,15,54,685,8793,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tame-colombia
+Támesis,Antioquia,2026 T2,1203,700,58.19,7,201,126,1251,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tamesis-colombia
+Taminango,Nariño,2026 T2,1680,1552,92.38,8,21,22,1206,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-taminango-colombia
+Tangua,Nariño,2026 T2,500,491,98.2,5,85,5,349,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tangua-colombia
+Tarazá,Antioquia,2026 T2,848,652,76.89,9,67,154,1104,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-taraza-colombia
+Tarqui,Huila,2026 T2,1349,892,66.12,11,42,46,1150,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tarqui-colombia
+Tarso,Antioquia,2026 T2,581,234,40.28,8,145,103,437,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tarso-colombia
+Tauramena,Casanare,2026 T2,1272,842,66.19,7,67,334,1184,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tauramena-colombia
+Tausa,Cundinamarca,2026 T2,517,208,40.23,13,80,57,442,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tausa-colombia
+Tena,Cundinamarca,2026 T2,863,554,64.19,12,184,64,484,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tena-colombia
+Tenjo,Cundinamarca,2026 T2,5202,4388,84.35,24,551,297,4464,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tenjo-colombia
+Teruel,Huila,2026 T2,878,652,74.26,9,63,15,566,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-teruel-colombia
+Tesalia,Huila,2026 T2,1047,917,87.58,10,73,50,911,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tesalia-colombia
+Tibaná,Boyacá,2026 T2,649,262,40.37,8,68,20,471,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tibana-colombia
+Tibasosa,Boyacá,2026 T2,2670,2483,93.0,10,214,32,2203,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tibasosa-colombia
+Tibirita,Cundinamarca,2026 T2,537,395,73.56,6,129,23,85,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tibirita-colombia
+Tibú,Norte de Santander,2026 T2,4508,2063,45.76,14,99,2436,3441,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tibu-colombia
+Tierralta,Córdoba,2026 T2,4630,2177,47.02,15,42,680,3863,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tierralta-colombia
+Timaná,Huila,2026 T2,1413,1209,85.56,11,54,52,1128,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-timana-colombia
+Timbío,Cauca,2026 T2,2556,2440,95.46,13,91,33,758,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-timbio-colombia
+Timbiquí,Cauca,2026 T2,663,331,49.92,7,61,330,496,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-timbiqui-colombia
+Titiribí,Antioquia,2026 T2,1278,92,7.2,12,21,117,1213,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-titiribi-colombia
+Toca,Boyacá,2026 T2,938,557,59.38,13,129,30,694,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-toca-colombia
+Tocaima,Cundinamarca,2026 T2,2562,1167,45.55,17,71,69,1933,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tocaima-colombia
+Tocancipá,Cundinamarca,2026 T2,24807,20110,81.07,33,516,199,22438,5,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tocancipa-colombia
+Toledo,Norte de Santander,2026 T2,1185,153,12.91,7,10,58,1042,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-toledo-colombia
+Tona,Santander,2026 T2,647,327,50.54,7,23,51,579,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tona-colombia
+Toribío,Cauca,2026 T2,942,626,66.45,8,40,40,770,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-toribio-colombia
+Toro,Valle del Cauca,2026 T2,2026,1854,91.51,13,246,28,1737,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-toro-colombia
+Trinidad,Casanare,2026 T2,1679,1419,84.51,8,31,185,770,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-trinidad-colombia
+Trujillo,Valle del Cauca,2026 T2,570,456,80.0,10,164,56,705,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-trujillo-colombia
+Tubará,Atlántico,2026 T2,791,533,67.38,9,79,243,756,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tubara-colombia
+Tuchín,Córdoba,2026 T2,691,663,95.95,14,36,28,770,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tuchin-colombia
+Tuluá,Valle del Cauca,2026 T2,45219,25799,57.05,24,542,213,43156,7,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tulua-colombia
+Tunja,Boyacá,2026 T2,59359,43433,73.17,32,468,111,58527,29,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tunja-colombia
+Túquerres,Nariño,2026 T2,4306,3475,80.7,15,92,24,3654,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tuquerres-colombia
+Turbaco,Bolívar,2026 T2,23035,11594,50.33,17,562,307,26053,4,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-turbaco-colombia
+Turbaná,Bolívar,2026 T2,1066,1024,96.06,11,85,38,1288,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-turbana-colombia
+Turbo,Antioquia,2026 T2,15794,12496,79.12,29,356,749,15366,9,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-turbo-colombia
+Tuta,Boyacá,2026 T2,1395,926,66.38,18,132,46,897,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-tuta-colombia
+Une,Cundinamarca,2026 T2,666,455,68.32,9,45,8,308,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-une-colombia
+Unión Panamericana,Chocó,2026 T2,1423,1306,91.78,6,81,117,1048,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-union-panamericana-colombia
+Uribe,Meta,2026 T2,1258,478,38.0,11,66,774,658,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-uribe-colombia
+Uribia,La Guajira,2026 T2,3634,1387,38.17,15,77,1026,1947,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-uribia-colombia
+Urrao,Antioquia,2026 T2,3669,2323,63.31,10,55,437,3120,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-urrao-colombia
+Urumita,La Guajira,2026 T2,2601,1853,71.24,6,44,21,540,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-urumita-colombia
+Usiacurí,Atlántico,2026 T2,649,615,94.76,9,51,34,623,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-usiacuri-colombia
+Valdivia,Antioquia,2026 T2,1337,740,55.35,8,42,80,817,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-valdivia-colombia
+Valencia,Córdoba,2026 T2,1723,1611,93.5,13,46,107,1218,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-valencia-colombia
+Valle de San José,Santander,2026 T2,897,510,56.86,10,37,17,748,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-valle-de-san-jose-colombia
+Valle del Guamuez,Putumayo,2026 T2,4498,3653,81.21,10,385,186,5042,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-valle-del-guamuez-colombia
+Valledupar,Cesar,2026 T2,93753,44835,47.82,28,582,1344,98308,63,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-valledupar-colombia
+Valparaíso,Antioquia,2026 T2,623,515,82.66,5,219,39,448,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-valparaiso-colombia
+Vegachí,Antioquia,2026 T2,1771,1463,82.61,8,29,230,1602,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-vegachi-colombia
+Vélez,Santander,2026 T2,2053,1776,86.51,13,77,62,1666,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-velez-colombia
+Venadillo,Tolima,2026 T2,704,661,93.89,10,48,40,572,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-venadillo-colombia
+Venecia,Antioquia,2026 T2,2005,1558,77.71,10,188,143,1743,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-venecia-colombia
+Ventaquemada,Boyacá,2026 T2,898,824,91.76,9,165,28,385,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-ventaquemada-colombia
+Victoria,Caldas,2026 T2,1045,789,75.5,11,84,55,1229,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-victoria-colombia
+Vijes,Valle del Cauca,2026 T2,1082,950,87.8,12,124,33,1329,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-vijes-colombia
+Villa de Leyva,Boyacá,2026 T2,6378,4315,67.65,15,242,137,6332,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villa-de-leyva-colombia
+Villa de San Diego de Ubaté,Cundinamarca,2026 T2,12091,6957,57.54,20,296,62,11578,4,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villa-de-san-diego-de-ubate-colombia
+Villa del Rosario,Norte de Santander,2026 T2,23899,15291,63.98,22,452,1019,19680,8,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villa-del-rosario-colombia
+Villa Rica,Cauca,2026 T2,709,666,93.94,11,84,31,235,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villa-rica-colombia
+Villagarzón,Putumayo,2026 T2,1301,1202,92.39,12,285,97,1657,2,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villagarzon-colombia
+Villamaría,Caldas,2026 T2,16061,3590,22.35,18,436,170,14619,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villamaria-colombia
+Villanueva,Bolívar,2026 T2,986,923,93.61,10,43,62,544,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villanueva-bolivar-colombia
+Villanueva,Casanare,2026 T2,5555,5199,93.59,11,326,246,3849,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villanueva-colombia
+Villanueva,La Guajira,2026 T2,5209,4172,80.09,10,65,21,1935,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villanueva-la-guajira-colombia
+Villapinzón,Cundinamarca,2026 T2,2160,1937,89.68,13,63,46,1864,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villapinzon-colombia
+Villavicencio,Meta,2026 T2,140297,86068,61.35,60,597,3013,131580,86,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villavicencio-colombia
+Villeta,Cundinamarca,2026 T2,9029,8558,94.78,17,478,226,7543,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-villeta-colombia
+Viotá,Cundinamarca,2026 T2,1342,731,54.47,12,71,62,1353,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-viota-colombia
+Vistahermosa,Meta,2026 T2,990,802,81.01,8,65,156,848,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-vistahermosa-colombia
+Viterbo,Caldas,2026 T2,2731,2128,77.92,12,340,115,2774,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-viterbo-colombia
+Yacuanquer,Nariño,2026 T2,929,902,97.09,8,84,11,778,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-yacuanquer-colombia
+Yaguará,Huila,2026 T2,779,640,82.16,7,105,135,605,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-yaguara-colombia
+Yalí,Antioquia,2026 T2,820,549,66.95,4,153,221,691,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-yali-colombia
+Yarumal,Antioquia,2026 T2,5369,4681,87.19,19,207,88,4638,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-yarumal-colombia
+Yolombó,Antioquia,2026 T2,2192,1575,71.85,10,86,441,1632,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-yolombo-colombia
+Yondó,Antioquia,2026 T2,608,57,9.38,6,88,369,668,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-yondo-colombia
+Yopal,Casanare,2026 T2,44521,20874,46.89,30,454,1527,39901,45,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-yopal-colombia
+Yotoco,Valle del Cauca,2026 T2,850,671,78.94,16,84,68,812,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-yotoco-colombia
+Yumbo,Valle del Cauca,2026 T2,28377,20519,72.31,39,452,376,22986,16,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-yumbo-colombia
+Zapatoca,Santander,2026 T2,1910,881,46.13,12,38,39,1779,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-zapatoca-colombia
+Zaragoza,Antioquia,2026 T2,671,49,7.3,6,123,510,1491,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-zaragoza-colombia
+Zarzal,Valle del Cauca,2026 T2,7936,7807,98.37,19,216,71,7675,1,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-zarzal-colombia
+Zipaquirá,Cundinamarca,2026 T2,47062,35228,74.85,34,558,196,42679,9,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-zipaquira-colombia
+Zona Bananera,Magdalena,2026 T2,1507,1343,89.12,11,40,164,1215,0,https://www.aptologia.com/estudios/internet-fijo-fibra-optica-zona-bananera-colombia
